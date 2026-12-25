@@ -1,0 +1,112 @@
+:root {
+  font-family: "Open Sans", "Lucida Sans Unicode", sans-serif;
+}
+a:hover {
+  color: yellow;
+}
+aside {
+  border-style: solid;
+  border-color: #005;
+  text-align: center;
+  float: right;
+}
+.aside {
+  position: relative;
+  top: 30%;
+}
+body {
+  margin: 0;
+}
+.button {
+  background-color: #D22B2B;
+ color: white;
+ text-align: center;
+}
+.contact-me {
+  text-align: center;
+  padding: 2%;
+}
+footer {
+  background-color: #005;
+  color: white;
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+  padding: 1%;
+}
+#ncheader {
+  background-color: #005;
+}
+main {
+  display: inline-grid;
+  grid-template-columns: 80% 20%;
+}
+header {
+  background-color: #D22B2B;
+  color: white;
+  font-size: 5rem;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+}
+.icon {
+  background-color: #D22B2B;
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  top: 20px;
+  left:20px;
+}
+img {
+  width: 300px;
+  height: 300px;
+}
+li >  a {
+  color: white;
+  padding: 14px 32px;
+  text-decoration: none;
+}
+ul {
+  background-color: #005;
+  font-size: 2rem;
+  list-style-type: none;
+  margin: 0;
+  text-align: center;
+  padding: 2%;
+}
+ul > li {
+  display: inline;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+section {
+  border-style: solid;
+  border-color: #005;
+  border-width: thick;
+  list-style-position: inside;
+  text-align: center;
+  padding: 1%;
+}
+table {
+  text-align: center;
+  padding: 2%;
+  border-style: solid;
+  border-color: #005;
+  border-collapse: collapse;
+  margin-left: auto;
+  margin-right: auto;
+}
+td {
+  height: 50px;
+  padding: 10px;
+  border-bottom: 1px solid #005;
+  border-right: 1px solid #005;
+}
+th {
+  background-color: #005;
+  color: white;
+  height: 20px;
+}
+.references {
+  font-size: 12px;
+}
